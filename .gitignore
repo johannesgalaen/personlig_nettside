@@ -7,3 +7,6 @@
 # Midlertidige filer og logger
 *.log
 .vscode/
+
+# Privat karakterutskrift (inneholder fødselsnummer og karakterer)
+*Karakterutskrift*

@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fagkombinasjon og tekniske verktøy for Johannes Edelssønn Galåen ved NTNU, Ingeniørvitenskap og IKT med hovedprofil IKT og Petrolemsfag.">
+  <title data-no="Johannes E. Galåen | Fagkombinasjon" data-en="Johannes E. Galåen | Coursework">Johannes E. Galåen | Fagkombinasjon</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container container--wide header-inner">
+      <a class="logo" href="index.html">Johannes E. Galåen</a>
+      <div class="header-right">
+        <nav class="nav" aria-label="Hovedmeny">
+          <a class="nav-link" href="index.html" data-no="Meg & reisen" data-en="About & Journey">Meg &amp; reisen</a>
+          <a class="nav-link active" href="fagkombinasjon.html" aria-current="page" data-no="Fagkombinasjon" data-en="Coursework">Fagkombinasjon</a>
+          <a class="nav-link" href="prosjekter.html" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Velg språk">
+            <button type="button" class="lang-btn active" data-lang="no" aria-pressed="true">NO</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Bytt fargetema" title="Bytt lyst/mørkt tema"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         Intro + fordelingsbarer + kompakt interaktiv verktøyboks
+         ================================================================ -->
+    <section class="hero hero--compact">
+      <div class="container container--wide">
+        <p class="eyebrow" data-no="Ingeniørvitenskap & IKT · Hovedprofil: IKT og petroleumsfag" data-en="Engineering & ICT · Specialization: ICT & Petroleum Engineering">Ingeniørvitenskap &amp; IKT · Hovedprofil: IKT og petroleumsfag</p>
+        <h1 data-no="Fagkombinasjon" data-en="Coursework & Technical Profile">Fagkombinasjon</h1>
+        <p class="lead"
+           data-no="Ingeniørvitenskap og IKT er en litt uortodoks kombinasjon som kobler tung informatikk og datavitenskap med matematikk, klassiske ingeniørfag og petroleumsfag. Under ser du både hvordan fagfordelingen er i dag, hvordan den blir ved fullført master, og hvilke tekniske verktøy studiet gir."
+           data-en="Engineering and ICT is a slightly unorthodox degree that combines core computer science and data with mathematics, classical engineering, and petroleum engineering. Below is both my current course distribution, my expected mix upon completing the master's degree, and the technical tools built along the way.">
+          Ingeniørvitenskap og IKT er en litt uortodoks kombinasjon som kobler tung informatikk og datavitenskap med matematikk, klassiske ingeniørfag og petroleumsfag. Under ser du både hvordan fagfordelingen er i dag, hvordan den blir ved fullført master, og hvilke tekniske verktøy studiet gir.
+        </p>
+
+        <!-- Fordelingsbarer: Nåværende vs. Forventet ved fullført master -->
+        <div class="mix-panel" role="region" aria-label="Fordeling av fagkategorier">
+          <div class="mix-row">
+            <div class="mix-row-head">
+              <span class="mix-label" data-no="Fagfordeling nå (inkl. pågående)" data-en="Current course distribution (incl. in progress)">Fagfordeling nå (inkl. pågående)</span>
+              <span class="mix-sub" data-no="20 fullførte + 4 pågående = 24 emner · 180 sp" data-en="20 completed + 4 in progress = 24 courses · 180 ECTS">20 fullførte + 4 pågående = 24 emner · 180 sp</span>
+            </div>
+            <div class="mix-bar mix-bar--animate">
+              <a class="mix-seg mix-seg--eng" style="width: 20.833%;" href="#cat-ingenior"
+                 data-tip-no="5/24 emner (20,8 %) fullført i tradisjonelle ingeniøremner"
+                 data-tip-en="5/24 courses (20.8%) completed in core engineering">21%</a>
+
+              <div class="mix-group" style="width: 29.167%;">
+                <a class="mix-seg mix-seg--data" style="width: 85.714%;" href="#cat-data"
+                   data-tip-no="6/24 emner fullført i data (totalt 7/24 = 29,2 % inkl. pågående)"
+                   data-tip-en="6/24 completed in data (7/24 = 29.2% incl. in progress)"></a>
+                <a class="mix-seg mix-seg--data mix-seg--wip" style="width: 14.286%;" href="#TPG4155"
+                   data-tip-no="1/24 pågående emne i data: TPG4155 (totalt 7/24 = 29,2 %)"
+                   data-tip-en="1/24 in progress in data: TPG4155 (7/24 = 29.2% total)"></a>
+                <span class="mix-group-label">29%</span>
+              </div>
+
+              <div class="mix-group" style="width: 16.666%;">
+                <a class="mix-seg mix-seg--pet" style="width: 50%;" href="#cat-petroleum"
+                   data-tip-no="2/24 emner fullført i petroleum (totalt 4/24 = 16,7 % inkl. pågående)"
+                   data-tip-en="2/24 completed in petroleum (4/24 = 16.7% incl. in progress)"></a>
+                <a class="mix-seg mix-seg--pet mix-seg--wip" style="width: 50%;" href="#TPG4145"
+                   data-tip-no="2/24 pågående emner i petroleum: TPG4145 & TPG4210 (totalt 4/24 = 16,7 %)"
+                   data-tip-en="2/24 in progress in petroleum: TPG4145 & TPG4210 (4/24 = 16.7% total)"></a>
+                <span class="mix-group-label">17%</span>
+              </div>
+
+              <div class="mix-group" style="width: 25%;">
+                <a class="mix-seg mix-seg--math" style="width: 83.333%;" href="#cat-matte"
+                   data-tip-no="5/24 emner fullført i matte (totalt 6/24 = 25 % inkl. pågående)"
+                   data-tip-en="5/24 completed in math (6/24 = 25% incl. in progress)"></a>
+                <a class="mix-seg mix-seg--math mix-seg--wip" style="width: 16.667%;" href="#TMA4431"
+                   data-tip-no="1/24 pågående emne i matte: TMA4431 (totalt 6/24 = 25 %)"
+                   data-tip-en="1/24 in progress in math: TMA4431 (6/24 = 25% total)"></a>
+                <span class="mix-group-label">25%</span>
+              </div>
+
+              <a class="mix-seg mix-seg--other" style="width: 8.334%;" href="#cat-andre"
+                 data-tip-no="2/24 emner (8,3 %) fullført i andre emner / K-emner"
+                 data-tip-en="2/24 courses (8.3%) completed in general / K-courses">8%</a>
+            </div>
+          </div>
+
+          <div class="mix-row">
+            <div class="mix-row-head">
+              <span class="mix-label" data-no="Forventet ved fullført master" data-en="Expected upon M.Sc. graduation">Forventet ved fullført master</span>
+              <span class="mix-sub" data-no="40 emner · 300 sp (inkl. prosjektoppgave & master)" data-en="40 courses · 300 ECTS (incl. specialization project & thesis)">40 emner · 300 sp (inkl. prosjektoppgave &amp; master)</span>
+            </div>
+            <div class="mix-bar mix-bar--animate mix-bar--delay">
+              <a class="mix-seg mix-seg--eng" style="width: 12.5%;" href="#cat-ingenior"
+                 data-tip-no="5/40 av mine emner (12,5 %) er tradisjonelle ingeniøremner"
+                 data-tip-en="5/40 of my courses (12.5%) are core engineering">12,5%</a>
+              <a class="mix-seg mix-seg--data" style="width: 27.5%;" href="#cat-data"
+                 data-tip-no="11/40 av mine emner (27,5 %) er data"
+                 data-tip-en="11/40 of my courses (27.5%) are computer science & data">27,5%</a>
+              <a class="mix-seg mix-seg--pet" style="width: 35%;" href="#cat-petroleum"
+                 data-tip-no="14/40 av mine emner (35 %) er petroleumspesifikke emner"
+                 data-tip-en="14/40 of my courses (35%) are petroleum engineering">35%</a>
+              <a class="mix-seg mix-seg--math" style="width: 15%;" href="#cat-matte"
+                 data-tip-no="6/40 av mine emner (15 %) er matematiske fag"
+                 data-tip-en="6/40 of my courses (15%) are mathematics">15%</a>
+              <a class="mix-seg mix-seg--other" style="width: 10%;" href="#cat-andre"
+                 data-tip-no="4/40 av mine emner (10 %) er andre emner / K-emner"
+                 data-tip-en="4/40 of my courses (10%) are general / K-courses">10%</a>
+            </div>
+          </div>
+
+          <div class="mix-legend">
+            <a class="mix-legend-item" href="#cat-ingenior">
+              <span class="mix-dot mix-dot--eng" aria-hidden="true"></span>
+              <span data-no="Tradisjonelle ingeniøremner" data-en="Core Engineering">Tradisjonelle ingeniøremner</span>
+            </a>
+            <a class="mix-legend-item" href="#cat-data">
+              <span class="mix-dot mix-dot--data" aria-hidden="true"></span>
+              <span data-no="Data" data-en="Computer Science & Data">Data</span>
+            </a>
+            <a class="mix-legend-item" href="#cat-petroleum">
+              <span class="mix-dot mix-dot--pet" aria-hidden="true"></span>
+              <span data-no="Petroleumspesifikke emner" data-en="Petroleum Engineering">Petroleumspesifikke emner</span>
+            </a>
+            <a class="mix-legend-item" href="#cat-matte">
+              <span class="mix-dot mix-dot--math" aria-hidden="true"></span>
+              <span data-no="Matematiske fag" data-en="Mathematics">Matematiske fag</span>
+            </a>
+            <a class="mix-legend-item" href="#cat-andre">
+              <span class="mix-dot mix-dot--other" aria-hidden="true"></span>
+              <span data-no="Andre emner / K-emner" data-en="Other / General Courses">Andre emner / K-emner</span>
+            </a>
+            <span class="mix-legend-item">
+              <span class="mix-dot mix-dot--wip" aria-hidden="true"></span>
+              <span data-no="Stripet = Pågår nå (4 emner)" data-en="Striped = In progress (4 courses)">Stripet = Pågår nå (4 emner)</span>
+            </span>
+          </div>
+
+          <!-- Knapp for å sammenligne med tradisjonell Petroleums- og reservoarteknologi -->
+          <div class="compare-trigger-wrap">
+            <button id="compare-toggle"
+                    type="button"
+                    class="compare-btn"
+                    aria-expanded="false"
+                    aria-controls="compare-drawer">
+              <span class="compare-btn-label"
+                    data-no="Sammenlign med tradisjonell Petroleums- og reservoarteknologi"
+                    data-en="Compare with traditional Petroleum & Reservoir Engineering">
+                Sammenlign med tradisjonell Petroleums- og reservoarteknologi
+              </span>
+              <svg class="compare-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div id="compare-drawer" class="compare-drawer" aria-hidden="true">
+            <div class="compare-drawer-inner">
+              <div class="compare-content">
+                <div class="mix-row">
+                  <div class="mix-row-head">
+                    <span class="mix-label"
+                          data-no="Tradisjonell Petroleums- og reservoarteknologi (MTGEORT)"
+                          data-en="Traditional Petroleum & Reservoir Engineering (MTGEORT)">
+                      Tradisjonell Petroleums- og reservoarteknologi (MTGEORT)
+                    </span>
+                    <span class="mix-sub"
+                          data-no="40 emner · 300 sp (grønn = Geologi og petroleumsfag)"
+                          data-en="40 courses · 300 ECTS (green = Geology & Petroleum)">
+                      40 emner · 300 sp (grønn = Geologi og petroleumsfag)
+                    </span>
+                  </div>
+                  <div class="mix-bar compare-bar">
+                    <span class="mix-seg mix-seg--eng" style="width: 17.5%;"
+                          data-tip-no="7/40 emner (17,5 %) er tradisjonelle ingeniøremner"
+                          data-tip-en="7/40 courses (17.5%) are core engineering">17,5%</span>
+                    <span class="mix-seg mix-seg--data" style="width: 5%;"
+                          data-tip-no="2/40 emner (5 %) er data"
+                          data-tip-en="2/40 courses (5%) are computer science & data">5%</span>
+                    <span class="mix-seg mix-seg--pet" style="width: 55%;"
+                          data-tip-no="22/40 emner (55 %) er geologi og petroleumsfag"
+                          data-tip-en="22/40 courses (55%) are geology & petroleum">55%</span>
+                    <span class="mix-seg mix-seg--math" style="width: 12.5%;"
+                          data-tip-no="5/40 emner (12,5 %) er matematiske fag"
+                          data-tip-en="5/40 courses (12.5%) are mathematics">12,5%</span>
+                    <span class="mix-seg mix-seg--other" style="width: 10%;"
+                          data-tip-no="4/40 emner (10 %) er andre emner / K-emner"
+                          data-tip-en="4/40 courses (10%) are general / K-courses">10%</span>
+                  </div>
+                </div>
+
+                <div class="compare-takeaways">
+                  <div class="compare-box">
+                    <span class="compare-box-title" data-no="Hva dere får" data-en="What you gain">Hva dere får</span>
+                    <p data-no="Over fem ganger så mye data og informatikk (27,5 % mot 5 %), med Python, Java, SQL, algoritmer, programvareutvikling og maskinlæring kombinert med 35 % petroleumsfordypning."
+                       data-en="Over five times as much computer science and data (27.5% vs. 5%), covering Python, Java, SQL, algorithms, software engineering, and machine learning paired with 35% petroleum engineering.">
+                      Over fem ganger så mye data og informatikk (27,5 % mot 5 %), med Python, Java, SQL, algoritmer, programvareutvikling og maskinlæring kombinert med 35 % petroleumsfordypning.
+                    </p>
+                  </div>
+
+                  <div class="compare-box compare-box--team">
+                    <span class="compare-box-title" data-no="Styrken i et team" data-en="Strength in a team">Styrken i et team</span>
+                    <p data-no="Jeg forstår både petroleumsfaget og koden bak verktøyene. Det gjør meg til et naturlig bindeledd mellom domenespesialister og utviklere, slik at feltdata og modeller raskere blir til gode løsninger."
+                       data-en="I speak both petroleum engineering and the code behind the tools, acting as a natural bridge between domain specialists and developers so field data and models turn into practical solutions faster.">
+                      Jeg forstår både petroleumsfaget og koden bak verktøyene. Det gjør meg til et naturlig bindeledd mellom domenespesialister og utviklere, slik at feltdata og modeller raskere blir til gode løsninger.
+                    </p>
+                  </div>
+                </div>
+
+                <p class="compare-footnote"
+                   data-no="Omtrentlig sammenligning basert på NTNUs studieplan for MTGEORT (Petroleums- og reservoarteknologi) og egen planlagt master (40 emner / 300 sp)."
+                   data-en="Approximate comparison based on NTNU's MTGEORT (Petroleum and Reservoir Engineering) study plan and my planned M.Sc. curriculum (40 courses / 300 ECTS).">
+                  Omtrentlig sammenligning basert på NTNUs studieplan for MTGEORT (Petroleums- og reservoarteknologi) og egen planlagt master (40 emner / 300 sp).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stor kompakt boks med klikkbare verktøybokser inni -->
+        <div class="toolbox-panel" role="region" aria-label="Tekniske verktøy og metoder">
+          <div class="toolbox-head">
+            <span class="toolbox-title" data-no="Tekniske verktøy & metoder" data-en="Technical Tools & Methods">Tekniske verktøy &amp; metoder</span>
+            <span class="toolbox-hint" data-no="Trykk på en boks for å hoppe rett til emnet" data-en="Click any box to jump straight to the course">Trykk på en boks for å hoppe rett til emnet</span>
+          </div>
+          <div class="toolbox-grid">
+            <a class="tool-chip" href="#TDT4109">Python</a>
+            <a class="tool-chip" href="#TDT4100">Java</a>
+            <a class="tool-chip" href="#TDT4145">SQL</a>
+            <a class="tool-chip" href="#TDT4145" data-no="ER-modellering" data-en="ER Modelling">ER-modellering</a>
+            <a class="tool-chip" href="#TDT4172">scikit-learn</a>
+            <a class="tool-chip" href="#TDT4172">NumPy &amp; Pandas</a>
+            <a class="tool-chip" href="#TDT4140">Git &amp; GitHub</a>
+            <a class="tool-chip" href="#TDT4140">Scrum / Agile</a>
+            <a class="tool-chip" href="#TDT4120" data-no="Algoritmer & Big-O" data-en="Algorithms & Big-O">Algoritmer &amp; Big-O</a>
+            <a class="tool-chip" href="#TDT4100" data-no="UML & Enhetstesting" data-en="UML & Unit Testing">UML &amp; Enhetstesting</a>
+            <a class="tool-chip tool-chip--wip" href="#TPG4155" data-no="Numerikk & Optimering" data-en="Numerics & Optimization">Numerikk &amp; Optimering</a>
+            <a class="tool-chip" href="#TPG4175" data-no="Brønnlogging & Petrofysikk" data-en="Well Logging & Petrophysics">Brønnlogging &amp; Petrofysikk</a>
+            <a class="tool-chip" href="#TPG4105" data-no="Reservoar & Boring" data-en="Reservoir & Drilling">Reservoar &amp; Boring</a>
+            <a class="tool-chip tool-chip--wip" href="#TPG4145" data-no="PVT & Reservoarstrømning" data-en="PVT & Reservoir Flow">PVT &amp; Reservoarstrømning</a>
+            <a class="tool-chip tool-chip--wip" href="#TPG4210" data-no="Boreteknologi" data-en="Drilling Engineering">Boreteknologi</a>
+            <a class="tool-chip" href="#TEP4100" data-no="Fluidmekanikk" data-en="Fluid Mechanics">Fluidmekanikk</a>
+            <a class="tool-chip" href="#TKT4116" data-no="Fasthetslære & Statikk" data-en="Statics & Mechanics">Fasthetslære &amp; Statikk</a>
+            <a class="tool-chip" href="#TFY4106" data-no="Termodynamikk" data-en="Thermodynamics">Termodynamikk</a>
+            <a class="tool-chip" href="#TMA4245" data-no="Statistikk" data-en="Statistics">Statistikk</a>
+            <a class="tool-chip" href="#TMA4110" data-no="Lineær algebra" data-en="Linear Algebra">Lineær algebra</a>
+            <a class="tool-chip" href="#TMA4105" data-no="Vektoranalyse" data-en="Vector Analysis">Vektoranalyse</a>
+            <a class="tool-chip" href="#TMA4412" data-no="Diskret matematikk" data-en="Discrete Math">Diskret matematikk</a>
+            <a class="tool-chip tool-chip--wip" href="#TMA4431" data-no="PDE & Fourieranalyse" data-en="PDEs & Fourier Analysis">PDE &amp; Fourieranalyse</a>
+            <a class="tool-chip" href="#TIØ4252" data-no="Økonomi & Ledelse" data-en="Economics & Management">Økonomi &amp; Ledelse</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         1. Tradisjonelle ingeniøremner
+         ================================================================ -->
+    <section id="cat-ingenior" class="section">
+      <div class="container container--wide">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-no="Kategori 1 · 5 emner" data-en="Category 1 · 5 courses">Kategori 1 · 5 emner</span>
+          <h2 data-no="Tradisjonelle ingeniøremner" data-en="Core Engineering">Tradisjonelle ingeniøremner</h2>
+        </div>
+
+        <div class="course-grid">
+          <article id="TEP4100" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TEP4100</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TEP4100" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Fluidmekanikk" data-en="Fluid Mechanics">Fluidmekanikk</h3>
+            <p class="course-desc"
+               data-no="Strømning av væsker og gasser gjennom kontrollvolumanalyse, trykkfordeling, dimensjonsanalyse samt laminær og turbulent strømning."
+               data-en="Flow of liquids and gases through control volume analysis, pressure distribution, dimensional analysis, and laminar versus turbulent flow.">
+              Strømning av væsker og gasser gjennom kontrollvolumanalyse, trykkfordeling, dimensjonsanalyse samt laminær og turbulent strømning.
+            </p>
+          </article>
+
+          <article id="TFY4106" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TFY4106</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TFY4106" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Fysikk" data-en="Physics">Fysikk</h3>
+            <p class="course-desc"
+               data-no="Klassisk dynamikk, bevaringslover, bølgefysikk og termodynamikk koblet til eksperimentelt arbeid, usikkerhetsanalyse og numeriske beregninger."
+               data-en="Classical dynamics, conservation laws, wave physics, and thermodynamics paired with lab work, uncertainty analysis, and numerical methods.">
+              Klassisk dynamikk, bevaringslover, bølgefysikk og termodynamikk koblet til eksperimentelt arbeid, usikkerhetsanalyse og numeriske beregninger.
+            </p>
+          </article>
+
+          <article id="TKT4122" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TKT4122</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TKT4122" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Mekanikk 2" data-en="Mechanics 2">Mekanikk 2</h3>
+            <p class="course-desc"
+               data-no="Videregående faststoffmekanikk med statisk ubestemte systemer, 3D spenningstilstand, flytekriterier, torsjon, knekning og beregninger i Python."
+               data-en="Advanced solid mechanics covering statically indeterminate systems, 3D stress states, yield criteria, torsion, buckling, and Python analysis.">
+              Videregående faststoffmekanikk med statisk ubestemte systemer, 3D spenningstilstand, flytekriterier, torsjon, knekning og beregninger i Python.
+            </p>
+          </article>
+
+          <article id="TKT4116" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TKT4116</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TKT4116" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Mekanikk 1" data-en="Mechanics 1">Mekanikk 1</h3>
+            <p class="course-desc"
+               data-no="Grunnleggende statikk og fasthetslære med kraftlikevekt, fagverk, bøyemoment, spenning, tøyning og elastisitet i konstruksjoner."
+               data-en="Foundational statics and strength of materials covering equilibrium, trusses, bending moments, stress, strain, and structural elasticity.">
+              Grunnleggende statikk og fasthetslære med kraftlikevekt, fagverk, bøyemoment, spenning, tøyning og elastisitet i konstruksjoner.
+            </p>
+          </article>
+
+          <article id="TBM4130" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TBM4130</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TBM4130" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Ingeniørvitenskap og IKT, introduksjon" data-en="Engineering and ICT, Introduction">Ingeniørvitenskap og IKT, introduksjon</h3>
+            <p class="course-desc"
+               data-no="Tverrfaglig innføring i hvordan IKT-metoder og Python anvendes på tvers av ingeniørdisipliner som petroleum, marin teknikk og geomatikk."
+               data-en="Interdisciplinary introduction to applying ICT methods and Python across engineering domains such as petroleum, marine, and geomatics.">
+              Tverrfaglig innføring i hvordan IKT-metoder og Python anvendes på tvers av ingeniørdisipliner som petroleum, marin teknikk og geomatikk.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. Data
+         ================================================================ -->
+    <section id="cat-data" class="section">
+      <div class="container container--wide">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-no="Kategori 2 · 6 fullførte + 1 pågående" data-en="Category 2 · 6 completed + 1 in progress">Kategori 2 · 6 fullførte + 1 pågående</span>
+          <h2 data-no="Data" data-en="Computer Science & Data">Data</h2>
+        </div>
+
+        <div class="course-grid">
+          <article id="TPG4155" class="course-card course-card--wip reveal">
+            <div class="course-top">
+              <span class="course-code">TPG4155</span>
+              <span class="course-top-right">
+                <span class="course-wip-badge" data-no="Pågår nå" data-en="In progress">Pågår nå</span>
+                <a class="course-ext" href="https://www.ntnu.no/studier/emner/TPG4155#tab=omEmnet" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+              </span>
+            </div>
+            <h3 data-no="Datateknikk i ingeniørfag" data-en="Computer Methods in Engineering">Datateknikk i ingeniørfag</h3>
+            <p class="course-desc"
+               data-no="Numerisk løsning av differensialligninger og lineære systemer, gradientbasert optimering, automatisering og maskinlæring anvendt på ingeniørproblemer."
+               data-en="Numerical methods for ODEs, PDEs, and linear systems, optimization, automation, and machine learning applied to engineering problems.">
+              Numerisk løsning av differensialligninger og lineære systemer, gradientbasert optimering, automatisering og maskinlæring anvendt på ingeniørproblemer.
+            </p>
+            <ul class="tag-list">
+              <li data-no="Numerikk" data-en="Numerics">Numerikk</li>
+              <li data-no="Optimering" data-en="Optimization">Optimering</li>
+              <li>Python</li>
+            </ul>
+          </article>
+          <article id="TDT4172" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4172</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4172" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Introduksjon til maskinlæring" data-en="Introduction to Machine Learning">Introduksjon til maskinlæring</h3>
+            <p class="course-desc"
+               data-no="Innføring i dataanalyse og maskinlæring i Python med veiledet og uveiledet læring, modellevaluering og rammeverk som scikit-learn, NumPy og Pandas."
+               data-en="Introduction to data analysis and machine learning in Python covering supervised and unsupervised learning, model evaluation, and frameworks like scikit-learn, NumPy, and Pandas.">
+              Innføring i dataanalyse og maskinlæring i Python med veiledet og uveiledet læring, modellevaluering og rammeverk som scikit-learn, NumPy og Pandas.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>scikit-learn</li>
+              <li>NumPy &amp; Pandas</li>
+            </ul>
+          </article>
+
+          <article id="TDT4145" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4145</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4145" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Datamodellering og databasesystemer" data-en="Data Modelling, Databases and DBMS">Datamodellering og databasesystemer</h3>
+            <p class="course-desc"
+               data-no="Strukturering og lagring av data gjennom ER-modellering, relasjonsmodellen, SQL, normalisering, indeksering og transaksjonshåndtering."
+               data-en="Structuring and storing data through ER modelling, the relational model, SQL, normalization, indexing, and transaction management.">
+              Strukturering og lagring av data gjennom ER-modellering, relasjonsmodellen, SQL, normalisering, indeksering og transaksjonshåndtering.
+            </p>
+            <ul class="tag-list">
+              <li>SQL</li>
+              <li data-no="ER-modellering" data-en="ER Modelling">ER-modellering</li>
+              <li>Python</li>
+            </ul>
+          </article>
+
+          <article id="TDT4140" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4140</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4140" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Programvareutvikling" data-en="Software Engineering">Programvareutvikling</h3>
+            <p class="course-desc"
+               data-no="Praktisk programvareutvikling i team med smidige prosesser som Scrum, kravarbeid, arkitekturvalg, kvalitetssikring og versjonskontroll i Git."
+               data-en="Team-based software engineering covering agile workflows like Scrum, requirements, architecture choices, testing, and version control with Git.">
+              Praktisk programvareutvikling i team med smidige prosesser som Scrum, kravarbeid, arkitekturvalg, kvalitetssikring og versjonskontroll i Git.
+            </p>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>Scrum / Agile</li>
+              <li data-no="Testing" data-en="Testing">Testing</li>
+            </ul>
+          </article>
+
+          <article id="TDT4120" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4120</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4120" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Algoritmer og datastrukturer" data-en="Algorithms and Data Structures">Algoritmer og datastrukturer</h3>
+            <p class="course-desc"
+               data-no="Design og analyse av effektive algoritmer og datastrukturer, inkludert grafalgoritmer, dynamisk programmering og beregningskompleksitet."
+               data-en="Design and analysis of efficient algorithms and data structures, including graph algorithms, dynamic programming, and computational complexity.">
+              Design og analyse av effektive algoritmer og datastrukturer, inkludert grafalgoritmer, dynamisk programmering og beregningskompleksitet.
+            </p>
+            <ul class="tag-list">
+              <li data-no="Algoritmer" data-en="Algorithms">Algoritmer</li>
+              <li>Big-O</li>
+              <li>Python</li>
+            </ul>
+          </article>
+
+          <article id="TDT4100" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4100</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4100" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Objektorientert programmering" data-en="Object-Oriented Programming">Objektorientert programmering</h3>
+            <p class="course-desc"
+               data-no="Objektorientert design og utvikling i Java med klasser, arv, polymorfi, UML-diagrammer, designmønstre og enhetstesting."
+               data-en="Object-oriented design and programming in Java covering classes, inheritance, polymorphism, UML diagrams, design patterns, and unit testing.">
+              Objektorientert design og utvikling i Java med klasser, arv, polymorfi, UML-diagrammer, designmønstre og enhetstesting.
+            </p>
+            <ul class="tag-list">
+              <li>Java</li>
+              <li>UML</li>
+              <li data-no="Enhetstesting" data-en="Unit Testing">Enhetstesting</li>
+            </ul>
+          </article>
+
+          <article id="TDT4109" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TDT4109</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TDT4109" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Informasjonsteknologi, grunnkurs" data-en="Information Technology, Introduction">Informasjonsteknologi, grunnkurs</h3>
+            <p class="course-desc"
+               data-no="Grunnleggende programmering i Python med kontrollstrukturer, funksjoner, filbehandling, NumPy, Matplotlib og versjonskontroll."
+               data-en="Foundational programming in Python covering control structures, functions, file handling, NumPy, Matplotlib, and version control.">
+              Grunnleggende programmering i Python med kontrollstrukturer, funksjoner, filbehandling, NumPy, Matplotlib og versjonskontroll.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. Petroleumspesifikke emner
+         ================================================================ -->
+    <section id="cat-petroleum" class="section section--verv">
+      <div class="container container--wide">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-no="Kategori 3 · 2 fullførte + 2 pågående" data-en="Category 3 · 2 completed + 2 in progress">Kategori 3 · 2 fullførte + 2 pågående</span>
+          <h2 data-no="Petroleumspesifikke emner" data-en="Petroleum Engineering">Petroleumspesifikke emner</h2>
+          <p class="section-intro"
+             data-no="Hovedprofilen min er IKT og petroleumsfag, der denne kategorien vokser til 35 % av hele masteren gjennom fordypning, prosjektoppgave og masteroppgave."
+             data-en="My specialization is ICT and Petroleum Engineering, growing to 35% of the full master's degree through upcoming specialization courses, project work, and the master's thesis.">
+            Hovedprofilen min er IKT og petroleumsfag, der denne kategorien vokser til 35 % av hele masteren gjennom fordypning, prosjektoppgave og masteroppgave.
+          </p>
+        </div>
+
+        <div class="course-grid">
+          <article id="TPG4145" class="course-card course-card--wip reveal">
+            <div class="course-top">
+              <span class="course-code">TPG4145</span>
+              <span class="course-top-right">
+                <span class="course-wip-badge" data-no="Pågår nå" data-en="In progress">Pågår nå</span>
+                <a class="course-ext" href="https://www.ntnu.no/studier/emner/TPG4145#tab=omEmnet" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+              </span>
+            </div>
+            <h3 data-no="Reservoarfluider og strømning" data-en="Reservoir Fluids and Flow">Reservoarfluider og strømning</h3>
+            <p class="course-desc"
+               data-no="Faseoppførsel, PVT-analyse, radiell strømning i porøse medier, materialbalanse og brønntesting for reservoarer inkludert CCUS og geotermi."
+               data-en="Phase behavior, PVT analysis, radial flow in porous media, material balance, and well testing for reservoirs including CCUS and geothermal systems.">
+              Faseoppførsel, PVT-analyse, radiell strømning i porøse medier, materialbalanse og brønntesting for reservoarer inkludert CCUS og geotermi.
+            </p>
+            <ul class="tag-list">
+              <li>PVT</li>
+              <li data-no="Reservoarstrømning" data-en="Reservoir Flow">Reservoarstrømning</li>
+              <li>CCUS</li>
+            </ul>
+          </article>
+
+          <article id="TPG4210" class="course-card course-card--wip reveal">
+            <div class="course-top">
+              <span class="course-code">TPG4210</span>
+              <span class="course-top-right">
+                <span class="course-wip-badge" data-no="Pågår nå" data-en="In progress">Pågår nå</span>
+                <a class="course-ext" href="https://www.ntnu.no/studier/emner/TPG4210#tab=omEmnet" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+              </span>
+            </div>
+            <h3 data-no="Boreteknologi 1" data-en="Drilling Engineering 1">Boreteknologi 1</h3>
+            <p class="course-desc"
+               data-no="Boring av vertikale og avvikende brønner i trykksatte formasjoner med fokus på teknikk, HMS, økonomi, bærekraft og digitale arbeidsprosesser."
+               data-en="Drilling vertical and deviated wells in pressurized formations covering engineering, HSE, economics, sustainability, and digital workflows.">
+              Boring av vertikale og avvikende brønner i trykksatte formasjoner med fokus på teknikk, HMS, økonomi, bærekraft og digitale arbeidsprosesser.
+            </p>
+            <ul class="tag-list">
+              <li data-no="Boreteknologi" data-en="Drilling">Boreteknologi</li>
+              <li data-no="HMS" data-en="HSE">HMS</li>
+              <li data-no="Digitalisering" data-en="Digitalization">Digitalisering</li>
+            </ul>
+          </article>
+          <article id="TPG4175" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TPG4175</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TPG4175#tab=omEmnet" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Petrofysikk og borehullslogging, grunnkurs" data-en="Petrophysics and Well Logging, Basic Course">Petrofysikk og borehullslogging, grunnkurs</h3>
+            <p class="course-desc"
+               data-no="Innføring i tolkning av brønnloggdata som resistivitet, gamma, tetthet, akustikk og NMR for å bestemme porøsitet, permeabilitet og reservoaregenskaper."
+               data-en="Introduction to interpreting well log data such as resistivity, gamma ray, density, acoustic, and NMR measurements to evaluate porosity, permeability, and reservoir properties.">
+              Innføring i tolkning av brønnloggdata som resistivitet, gamma, tetthet, akustikk og NMR for å bestemme porøsitet, permeabilitet og reservoaregenskaper.
+            </p>
+            <ul class="tag-list">
+              <li data-no="Brønnlogging" data-en="Well Logging">Brønnlogging</li>
+              <li data-no="Petrofysikk" data-en="Petrophysics">Petrofysikk</li>
+              <li data-no="Undergrunnsdata" data-en="Subsurface Data">Undergrunnsdata</li>
+            </ul>
+          </article>
+
+          <article id="TPG4105" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TPG4105</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TPG4105" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Petroleumsteknologi, grunnkurs" data-en="Petroleum Engineering, Basic Course">Petroleumsteknologi, grunnkurs</h3>
+            <p class="course-desc"
+               data-no="Innføring i petroleumsgeologi, datainnsamling, brønnboring, formasjonsevaluering og metoder for beregning og utvinning av olje og gass."
+               data-en="Introduction to petroleum geology, data acquisition, drilling, formation evaluation, and methods for calculating and producing oil and gas.">
+              Innføring i petroleumsgeologi, datainnsamling, brønnboring, formasjonsevaluering og metoder for beregning og utvinning av olje og gass.
+            </p>
+            <ul class="tag-list">
+              <li data-no="Reservoar" data-en="Reservoir">Reservoar</li>
+              <li data-no="Boring" data-en="Drilling">Boring</li>
+              <li data-no="Utvinning" data-en="Production">Utvinning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. Matematiske fag
+         ================================================================ -->
+    <section id="cat-matte" class="section">
+      <div class="container container--wide">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-no="Kategori 4 · 5 fullførte + 1 pågående" data-en="Category 4 · 5 completed + 1 in progress">Kategori 4 · 5 fullførte + 1 pågående</span>
+          <h2 data-no="Matematiske fag" data-en="Mathematics">Matematiske fag</h2>
+        </div>
+
+        <div class="course-grid">
+          <article id="TMA4431" class="course-card course-card--wip reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4431</span>
+              <span class="course-top-right">
+                <span class="course-wip-badge" data-no="Pågår nå" data-en="In progress">Pågår nå</span>
+                <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4431/2026#tab=omEmnet" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+              </span>
+            </div>
+            <h3 data-no="Matematikk 4B: Integraltransformasjoner, PDE og maskinlæring" data-en="Mathematics 4B: Integral Transforms, PDEs and Machine Learning">Matematikk 4B: Integraltransformasjoner, PDE og maskinlæring</h3>
+            <p class="course-desc"
+               data-no="Laplacetransformasjon, Fourieranalyse, partielle differensialligninger samt matematiske metoder bak maskinlæring som matrisefaktorisering og nevrale nettverk."
+               data-en="Laplace transforms, Fourier analysis, partial differential equations, and mathematical foundations of machine learning including matrix factorization and neural networks.">
+              Laplacetransformasjon, Fourieranalyse, partielle differensialligninger samt matematiske metoder bak maskinlæring som matrisefaktorisering og nevrale nettverk.
+            </p>
+            <ul class="tag-list">
+              <li>PDE</li>
+              <li data-no="Fourieranalyse" data-en="Fourier Analysis">Fourieranalyse</li>
+              <li data-no="Nevrale nettverk" data-en="Neural Networks">Nevrale nettverk</li>
+            </ul>
+          </article>
+          <article id="TMA4110" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4110</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4110" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Matematikk 3: Lineær algebra" data-en="Mathematics 3: Linear Algebra">Matematikk 3: Lineær algebra</h3>
+            <p class="course-desc"
+               data-no="Matriseregning, vektorrom, egenverdier, ortogonalitet og lineære systemer som matematisk fundament for dataanalyse og simulering."
+               data-en="Matrix computation, vector spaces, eigenvalues, orthogonality, and linear systems as a mathematical foundation for data analysis and simulation.">
+              Matriseregning, vektorrom, egenverdier, ortogonalitet og lineære systemer som matematisk fundament for dataanalyse og simulering.
+            </p>
+          </article>
+
+          <article id="TMA4412" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4412</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4412" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Matematikk 2C: Diskret matematikk" data-en="Mathematics 2C: Discrete Mathematics">Matematikk 2C: Diskret matematikk</h3>
+            <p class="course-desc"
+               data-no="Logikk, mengdelære, kombinatorikk, grafteori og bevismetoder som teoretisk grunnmur for informatikk og algoritmikk."
+               data-en="Logic, set theory, combinatorics, graph theory, and proof techniques forming the theoretical backbone of computer science.">
+              Logikk, mengdelære, kombinatorikk, grafteori og bevismetoder som teoretisk grunnmur for informatikk og algoritmikk.
+            </p>
+          </article>
+
+          <article id="TMA4245" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4245</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4245" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Statistikk" data-en="Statistics">Statistikk</h3>
+            <p class="course-desc"
+               data-no="Sannsynlighetsregning, stokastiske modeller, estimering, hypotesetesting og regresjonsanalyse for dataforståelse under usikkerhet."
+               data-en="Probability theory, stochastic models, estimation, hypothesis testing, and regression analysis for reasoning under uncertainty.">
+              Sannsynlighetsregning, stokastiske modeller, estimering, hypotesetesting og regresjonsanalyse for dataforståelse under usikkerhet.
+            </p>
+          </article>
+
+          <article id="TMA4105" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4105</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4105" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Matematikk 2: Flervariabel analyse og vektoranalyse" data-en="Mathematics 2: Multivariable Calculus and Vector Analysis">Matematikk 2: Flervariabel analyse og vektoranalyse</h3>
+            <p class="course-desc"
+               data-no="Funksjoner av flere variabler, partielle deriverte, flerdimensjonale integraler og vektorfelt med direkte anvendelse i fysikk og strømning."
+               data-en="Multivariable functions, partial derivatives, multiple integrals, and vector fields with direct applications in physics and fluid flow.">
+              Funksjoner av flere variabler, partielle deriverte, flerdimensjonale integraler og vektorfelt med direkte anvendelse i fysikk og strømning.
+            </p>
+          </article>
+
+          <article id="TMA4100" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TMA4100</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TMA4100" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Matematikk 1: Envariabel analyse" data-en="Mathematics 1: Single Variable Calculus">Matematikk 1: Envariabel analyse</h3>
+            <p class="course-desc"
+               data-no="Differensialregning, integralregning, rekker og ordinære differensialligninger for modellering av kontinuerlige prosesser."
+               data-en="Differential and integral calculus, series, and ordinary differential equations for modelling continuous systems.">
+              Differensialregning, integralregning, rekker og ordinære differensialligninger for modellering av kontinuerlige prosesser.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. Andre emner / K-emner
+         ================================================================ -->
+    <section id="cat-andre" class="section">
+      <div class="container container--wide">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-no="Kategori 5 · 2 emner" data-en="Category 5 · 2 courses">Kategori 5 · 2 emner</span>
+          <h2 data-no="Andre emner / K-emner" data-en="Other / General Courses">Andre emner / K-emner</h2>
+          <p class="section-intro"
+             data-no="Obligatoriske bredde- og ledelsesemner som komplementerer den tekniske utdanningen."
+             data-en="Mandatory interdisciplinary and management courses complementing the technical curriculum.">
+            Obligatoriske bredde- og ledelsesemner som komplementerer den tekniske utdanningen.
+          </p>
+        </div>
+
+        <div class="course-grid">
+          <article id="TIØ4252" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">TIØ4252</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/TI%C3%984252" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Teknologiledelse" data-en="Technology Management">Teknologiledelse</h3>
+            <p class="course-desc"
+               data-no="Organisasjonsforståelse, teamarbeid, entreprenørskap, regnskapsanalyse og investeringsvurdering for teknologibaserte virksomheter."
+               data-en="Organizational theory, teamwork, entrepreneurship, financial accounting, and investment analysis for technology-driven companies.">
+              Organisasjonsforståelse, teamarbeid, entreprenørskap, regnskapsanalyse og investeringsvurdering for teknologibaserte virksomheter.
+            </p>
+          </article>
+
+          <article id="EXPH0300" class="course-card reveal">
+            <div class="course-top">
+              <span class="course-code">EXPH0300</span>
+              <a class="course-ext" href="https://www.ntnu.no/studier/emner/EXPH0300" target="_blank" rel="noopener noreferrer">NTNU &#8599;</a>
+            </div>
+            <h3 data-no="Examen philosophicum for naturvitenskap og teknologi" data-en="Examen Philosophicum for Science and Technology">Examen philosophicum for naturvitenskap og teknologi</h3>
+            <p class="course-desc"
+               data-no="Vitenskapsteori, etikk og kritisk refleksjon rundt teknologiens rolle og ansvar i samfunnet."
+               data-en="Philosophy of science, ethics, and critical reflection on the role and responsibility of technology in society.">
+              Vitenskapsteori, etikk og kritisk refleksjon rundt teknologiens rolle og ansvar i samfunnet.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide footer-inner">
+      <p>&copy; <span id="year"></span> Johannes Edelssønn Galåen</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/johannesgalaaen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/johannesgalaen" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:johannesgalaen@gmail.com" data-no="E-post" data-en="Email">E-post</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=10"></script>
+</body>
+</html>

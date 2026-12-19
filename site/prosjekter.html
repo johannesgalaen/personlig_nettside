@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prosjekter av Johannes Edelssønn Galåen: kode, studier og egne initiativer.">
+  <title data-no="Johannes E. Galåen | Prosjekter" data-en="Johannes E. Galåen | Projects">Johannes E. Galåen | Prosjekter</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container container--wide header-inner">
+      <a class="logo" href="index.html">Johannes E. Galåen</a>
+      <div class="header-right">
+        <nav class="nav" aria-label="Hovedmeny">
+          <a class="nav-link" href="index.html" data-no="Meg & reisen" data-en="About & Journey">Meg &amp; reisen</a>
+          <a class="nav-link" href="fagkombinasjon.html" data-no="Fagkombinasjon" data-en="Coursework">Fagkombinasjon</a>
+          <a class="nav-link active" href="prosjekter.html" aria-current="page" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Velg språk">
+            <button type="button" class="lang-btn active" data-lang="no" aria-pressed="true">NO</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Bytt fargetema" title="Bytt lyst/mørkt tema"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow" data-no="Utvalgt arbeid" data-en="Selected Work">Utvalgt arbeid</p>
+        <h1 data-no="Prosjekter" data-en="Projects">Prosjekter</h1>
+        <p class="lead"
+           data-no="Et eget rom for det jeg bygger, utforsker og lager, fra kode og studieprosjekter ved NTNU til egne ideer. Siden oppdateres fortløpende etter hvert som nye prosjekter tar form."
+           data-en="A dedicated space for what I build, explore, and create, from code and engineering coursework at NTNU to personal ideas. Updated continuously as new projects take shape.">
+          Et eget rom for det jeg bygger, utforsker og lager, fra kode og studieprosjekter ved NTNU til egne ideer. Siden oppdateres fortløpende etter hvert som nye prosjekter tar form.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filtrer prosjekter etter kategori">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-no="Alle" data-en="All">Alle</button>
+            <button type="button" class="filter-btn" data-filter="kode" aria-pressed="false" data-no="Kode" data-en="Code">Kode</button>
+            <button type="button" class="filter-btn" data-filter="studier" aria-pressed="false" data-no="Studier" data-en="Studies">Studier</button>
+            <button type="button" class="filter-btn" data-filter="annet" aria-pressed="false" data-no="Annet" data-en="Other">Annet</button>
+          </div>
+          <span id="project-count" class="filter-count" data-no="Viser 4 av 4 prosjekter" data-en="Showing 4 of 4 projects">Viser 4 av 4 prosjekter</span>
+        </div>
+
+        <div class="project-grid">
+          <!-- ============================================================
+               PROSJEKT 1 (Aktivt prosjekt)
+               Tips: Bytt ut .project-visual-label med <img src="assets/ditt-bilde.png" alt="...">
+               ============================================================ -->
+          <article class="project-card" data-category="kode">
+            <div class="project-visual">
+              <span class="project-visual-label">HTML · CSS · JS</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-category" data-no="Kode" data-en="Code">Kode</span>
+                <span class="project-status is-live" data-no="Live" data-en="Live">Live</span>
+              </div>
+              <h3 data-no="Personlig nettside" data-en="Personal Website">Personlig nettside</h3>
+              <p class="project-desc"
+                 data-no="Denne nettsiden er bygget fra bunnen med ren HTML, CSS og JavaScript uten tunge rammeverk. Den har nordisk redaksjonelt design, lyst og mørkt tema, tospråklig støtte (NO/EN) og publisering til folk.ntnu.no."
+                 data-en="This website is built from scratch with clean HTML, CSS, and JavaScript without heavy frameworks. It features a Nordic editorial layout, light and dark mode, bilingual support (NO/EN), and deployment to folk.ntnu.no.">
+                Denne nettsiden er bygget fra bunnen med ren HTML, CSS og JavaScript uten tunge rammeverk. Den har nordisk redaksjonelt design, lyst og mørkt tema, tospråklig støtte (NO/EN) og publisering til folk.ntnu.no.
+              </p>
+              <ul class="tag-list">
+                <li>HTML/CSS</li>
+                <li>JavaScript</li>
+                <li>NO / EN</li>
+                <li>GitHub</li>
+              </ul>
+              <div class="project-footer">
+                <a class="project-link" href="https://github.com/johannesgalaen/personlig_nettside" target="_blank" rel="noopener noreferrer" data-no="Se kode på GitHub →" data-en="View on GitHub →">Se kode på GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               MAL-KORT 2 (Studier) — Klar til å fylles ut
+               Fjern klassen "is-template" når du legger inn ditt eget prosjekt
+               ============================================================ -->
+          <article class="project-card is-template" data-category="studier">
+            <div class="project-visual">
+              <span class="project-visual-label" data-no="Plass til skjermbilde / figur" data-en="Image / diagram slot">Plass til skjermbilde / figur</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-category" data-no="Studier" data-en="Studies">Studier</span>
+                <span class="project-status" data-no="Kommer snart" data-en="Coming soon">Kommer snart</span>
+              </div>
+              <h3 data-no="Studieprosjekt i Ingeniørvitenskap & IKT" data-en="Engineering & ICT Course Project">Studieprosjekt i Ingeniørvitenskap &amp; IKT</h3>
+              <p class="project-desc"
+                 data-no="Mal-kort for prosjektoppgaver, rapporter eller simuleringer fra NTNU. Legg enkelt inn kort oppsummering, nøkkelord og lenke til PDF i site/assets/ eller GitHub-repo."
+                 data-en="Template card for engineering assignments, reports, or simulations from NTNU. Easily add a concise summary, tags, and a link to a PDF in site/assets/ or a GitHub repository.">
+                Mal-kort for prosjektoppgaver, rapporter eller simuleringer fra NTNU. Legg enkelt inn kort oppsummering, nøkkelord og lenke til PDF i <code>site/assets/</code> eller GitHub-repo.
+              </p>
+              <ul class="tag-list">
+                <li>NTNU</li>
+                <li>Python</li>
+                <li data-no="Rapport" data-en="Report">Rapport</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-link is-muted" data-no="Legg til lenke eller PDF" data-en="Add link or PDF">Legg til lenke eller PDF</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               MAL-KORT 3 (Kode) — Klar til å fylles ut
+               ============================================================ -->
+          <article class="project-card is-template" data-category="kode">
+            <div class="project-visual">
+              <span class="project-visual-label" data-no="Plass til skjermbilde / demo" data-en="Screenshot / demo slot">Plass til skjermbilde / demo</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-category" data-no="Kode" data-en="Code">Kode</span>
+                <span class="project-status" data-no="Mal" data-en="Template">Mal</span>
+              </div>
+              <h3 data-no="Sideprosjekt / Verktøy" data-en="Side Project / Tool">Sideprosjekt / Verktøy</h3>
+              <p class="project-desc"
+                 data-no="Plass til et eget kodeprosjekt, script eller webverktøy. Beskriv kort problemet du løste, hvordan du bygget det og hva du lærte."
+                 data-en="Space for a personal coding project, script, or web tool. Briefly describe the problem you solved, how you built it, and what you learned.">
+                Plass til et eget kodeprosjekt, script eller webverktøy. Beskriv kort problemet du løste, hvordan du bygget det og hva du lærte.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Utvikling" data-en="Development">Utvikling</li>
+                <li data-no="Automatisering" data-en="Automation">Automatisering</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-link is-muted" data-no="Legg til GitHub-lenke" data-en="Add GitHub link">Legg til GitHub-lenke</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               MAL-KORT 4 (Annet) — Klar til å fylles ut
+               ============================================================ -->
+          <article class="project-card is-template" data-category="annet">
+            <div class="project-visual">
+              <span class="project-visual-label" data-no="Plass til bilde" data-en="Image slot">Plass til bilde</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-category" data-no="Annet" data-en="Other">Annet</span>
+                <span class="project-status" data-no="Mal" data-en="Template">Mal</span>
+              </div>
+              <h3 data-no="Egne initiativer & ideer" data-en="Personal Initiatives & Ideas">Egne initiativer &amp; ideer</h3>
+              <p class="project-desc"
+                 data-no="Plass til prosjekter som ikke nødvendigvis er ren kode, for eksempel arrangementer, analyser, trening, friluftsliv eller andre initiativer du vil trekke frem."
+                 data-en="Space for projects beyond pure code, such as events, analyses, outdoor pursuits, or other initiatives you want to highlight.">
+                Plass til prosjekter som ikke nødvendigvis er ren kode, for eksempel arrangementer, analyser, trening, friluftsliv eller andre initiativer du vil trekke frem.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Initiativ" data-en="Initiative">Initiativ</li>
+                <li data-no="Prosjekt" data-en="Project">Prosjekt</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-link is-muted" data-no="Legg til lenke" data-en="Add link">Legg til lenke</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide footer-inner">
+      <p>&copy; <span id="year"></span> Johannes Edelssønn Galåen</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/johannesgalaaen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/johannesgalaen" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:johannesgalaen@gmail.com" data-no="E-post" data-en="Email">E-post</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=10"></script>
+</body>
+</html>
