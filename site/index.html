@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personlig nettside på folk.ntnu.no">
+  <title>Ditt Navn — NTNU</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Ditt Navn</a>
+      <nav class="nav" aria-label="Hovedmeny">
+        <a href="#om">Om meg</a>
+        <a href="#prosjekter">Prosjekter</a>
+        <a href="#kontakt">Kontakt</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Bytt fargetema" title="Bytt lyst/mørkt tema">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">Student ved NTNU</p>
+      <h1>Hei! Jeg er <span class="accent">Ditt Navn</span>.</h1>
+      <p class="lead">
+        Velkommen til min personlige nettside på <code>folk.ntnu.no</code>.
+        Her kan du skrive en kort introduksjon om deg selv, studiet ditt og hva du jobber med.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#prosjekter">Se prosjekter</a>
+        <a class="btn btn-secondary" href="#kontakt">Ta kontakt</a>
+      </div>
+    </section>
+
+    <section id="om" class="section container">
+      <h2>Om meg</h2>
+      <p>
+        Rediger denne teksten i <code>site/index.html</code>. Du kan for eksempel fortelle om
+        studieretningen din, faglige interesser, verv eller hobbyer.
+      </p>
+      <ul class="tag-list" aria-label="Interesser og ferdigheter">
+        <li>NTNU</li>
+        <li>Programmering</li>
+        <li>Prosjekter</li>
+        <li>Design</li>
+      </ul>
+    </section>
+
+    <section id="prosjekter" class="section container">
+      <h2>Prosjekter</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Prosjekt 1</h3>
+          <p>En kort beskrivelse av et prosjekt, en oppgave eller noe du har laget.</p>
+          <a class="card-link" href="#">Les mer &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Prosjekt 2</h3>
+          <p>Legg til lenker til GitHub, rapporter (PDF i <code>site/assets/</code>) eller demoer.</p>
+          <a class="card-link" href="#">Les mer &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Prosjekt 3</h3>
+          <p>Du kan enkelt kopiere en <code>&lt;article class="card"&gt;</code>-blokk for å legge til flere.</p>
+          <a class="card-link" href="#">Les mer &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section container">
+      <h2>Kontakt</h2>
+      <p>Ta gjerne kontakt via e-post eller finn meg på andre plattformer:</p>
+      <ul class="contact-list">
+        <li><strong>E-post:</strong> <a href="mailto:brukernavn@stud.ntnu.no">brukernavn@stud.ntnu.no</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/dittbrukernavn</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com/in/dittnavn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ditt Navn &middot; Publisert på <code>folk.ntnu.no</code></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

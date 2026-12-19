@@ -1,0 +1,9 @@
+# Mac-filer
+.DS_Store
+
+# Lokal NTNU-konfigurasjon (brukernavn m.m.)
+.ntnu-config
+
+# Midlertidige filer og logger
+*.log
+.vscode/

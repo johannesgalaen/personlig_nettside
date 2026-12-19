@@ -1,0 +1,8 @@
+# Hindre at besøkende ser rå fillister i mapper uten index.html
+Options -Indexes
+
+# Bruk UTF-8 som standard tegnsett
+AddDefaultCharset UTF-8
+
+# Egendefinert 404-side (relativ til rotmappen på folk.ntnu.no)
+ErrorDocument 404 /404.html

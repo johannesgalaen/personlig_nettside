@@ -1,0 +1,7 @@
+# Kopier denne filen til .ntnu-config og fyll inn ditt NTNU-brukernavn:
+#   cp .ntnu-config.example .ntnu-config
+#
+# Merk: .ntnu-config er ignorert av Git og lastes aldri opp til folk.ntnu.no.
+
+NTNU_USER="ditt_brukernavn"
+NTNU_HOST="login.stud.ntnu.no"
