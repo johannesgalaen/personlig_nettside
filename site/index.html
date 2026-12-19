@@ -3,92 +3,537 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personlig nettside på folk.ntnu.no">
-  <title>Ditt Navn — NTNU</title>
+  <meta name="description" content="Johannes Edelssønn Galåen, student i Ingeniørvitenskap og IKT ved NTNU. Jobber, verv, utdanning, interesser og prosjekter.">
+  <title data-no="Johannes E. Galåen | Meg & reisen" data-en="Johannes E. Galåen | About & Journey">Johannes E. Galåen | Meg &amp; reisen</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html">Ditt Navn</a>
-      <nav class="nav" aria-label="Hovedmeny">
-        <a href="#om">Om meg</a>
-        <a href="#prosjekter">Prosjekter</a>
-        <a href="#kontakt">Kontakt</a>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Bytt fargetema" title="Bytt lyst/mørkt tema">
-          <span class="theme-icon" aria-hidden="true">🌙</span>
-        </button>
-      </nav>
+    <div class="container container--wide header-inner">
+      <a class="logo" href="index.html">Johannes E. Galåen</a>
+      <div class="header-right">
+        <nav class="nav" aria-label="Hovedmeny">
+          <a class="nav-link active" href="index.html" aria-current="page" data-no="Meg & reisen" data-en="About & Journey">Meg &amp; reisen</a>
+          <a class="nav-link" href="fagkombinasjon.html" data-no="Fagkombinasjon" data-en="Coursework">Fagkombinasjon</a>
+          <a class="nav-link" href="prosjekter.html" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
+        </nav>
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Velg språk">
+            <button type="button" class="lang-btn active" data-lang="no" aria-pressed="true">NO</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Bytt fargetema" title="Bytt lyst/mørkt tema"></button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero container">
-      <p class="eyebrow">Student ved NTNU</p>
-      <h1>Hei! Jeg er <span class="accent">Ditt Navn</span>.</h1>
-      <p class="lead">
-        Velkommen til min personlige nettside på <code>folk.ntnu.no</code>.
-        Her kan du skrive en kort introduksjon om deg selv, studiet ditt og hva du jobber med.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#prosjekter">Se prosjekter</a>
-        <a class="btn btn-secondary" href="#kontakt">Ta kontakt</a>
+    <!-- ================================================================
+         Hero / Introduksjon med portrett
+         ================================================================ -->
+    <section class="hero">
+      <div class="container container--wide">
+        <div class="hero-split">
+          <div>
+            <p class="eyebrow" data-no="Ingeniørvitenskap & IKT · NTNU" data-en="Engineering & ICT · NTNU">Ingeniørvitenskap &amp; IKT · NTNU</p>
+            <h1>Johannes Edelssønn Galåen</h1>
+            <p class="lead"
+               data-no="Masterstudent ved NTNU i Trondheim som trives i skjæringspunktet mellom teknologi, mennesker og praktisk ansvar. Fra oppdrettsanlegg i Finnmark og festivalledelse i Oslo til studentråd, linjeforening og lange dager på ski: her er reisen min og litt om hvem jeg er utenfor CV-en."
+               data-en="M.Sc. student at NTNU in Trondheim working at the intersection of technology, people, and hands-on responsibility. From aquaculture sites in northern Norway and festival crew leadership in Oslo to student governance, student societies, and long days on skis: here is my journey and a glimpse of who I am beyond the CV.">
+              Masterstudent ved NTNU i Trondheim som trives i skjæringspunktet mellom teknologi, mennesker og praktisk ansvar. Fra oppdrettsanlegg i Finnmark og festivalledelse i Oslo til studentråd, linjeforening og lange dager på ski: her er reisen min og litt om hvem jeg er utenfor CV-en.
+            </p>
+
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span data-no="Trondheim, Norge" data-en="Trondheim, Norway">Trondheim, Norge</span>
+              </span>
+              <span class="hero-meta-item" data-no="Institutttillitsvalgt · IV-fakultetet" data-en="Department Representative · Faculty of Engineering">Institutttillitsvalgt · IV-fakultetet</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="prosjekter.html" data-no="Se mine prosjekter →" data-en="View my projects →">Se mine prosjekter &rarr;</a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/johannesgalaaen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="hero-portrait">
+            <img src="assets/profilbilde_redigert.JPG" alt="Portrett av Johannes Edelssønn Galåen ved NTNU" loading="eager">
+          </div>
+        </div>
+
+        <nav class="jump-links" aria-label="Hopp til seksjon">
+          <a class="jump-pill" href="#jobber" data-no="Jobber & betalte verv" data-en="Work & Paid Roles">Jobber &amp; betalte verv</a>
+          <a class="jump-pill" href="#frivillig" data-no="Frivillige verv" data-en="Voluntary Roles">Frivillige verv</a>
+          <a class="jump-pill" href="#utdanning" data-no="Utdanning" data-en="Education">Utdanning</a>
+        </nav>
       </div>
     </section>
 
-    <section id="om" class="section container">
-      <h2>Om meg</h2>
-      <p>
-        Rediger denne teksten i <code>site/index.html</code>. Du kan for eksempel fortelle om
-        studieretningen din, faglige interesser, verv eller hobbyer.
-      </p>
-      <ul class="tag-list" aria-label="Interesser og ferdigheter">
-        <li>NTNU</li>
-        <li>Programmering</li>
-        <li>Prosjekter</li>
-        <li>Design</li>
-      </ul>
-    </section>
+    <!-- ================================================================
+         Jobber og betalte verv + sidekolonne med interesser (Langrenn & Randonee)
+         ================================================================ -->
+    <section id="jobber" class="section">
+      <div class="container container--wide">
+        <div class="section-header">
+          <span class="section-kicker" data-no="Arbeidserfaring" data-en="Work Experience">Arbeidserfaring</span>
+          <h2 data-no="Jobber og betalte verv" data-en="Work & Paid Roles">Jobber og betalte verv</h2>
+          <p class="section-intro"
+             data-no="En kronologisk reise gjennom jobbene og de betalte vervene som har formet hvordan jeg leder, samarbeider og løser oppgaver, akkompagnert av glimt fra det som gir meg energi på fritiden."
+             data-en="A chronological journey through the jobs and paid roles that have shaped how I lead, collaborate, and deliver, paired with glimpses of what keeps me energized off the clock.">
+            En kronologisk reise gjennom jobbene og de betalte vervene som har formet hvordan jeg leder, samarbeider og løser oppgaver, akkompagnert av glimt fra det som gir meg energi på fritiden.
+          </p>
+        </div>
 
-    <section id="prosjekter" class="section container">
-      <h2>Prosjekter</h2>
-      <div class="card-grid">
-        <article class="card">
-          <h3>Prosjekt 1</h3>
-          <p>En kort beskrivelse av et prosjekt, en oppgave eller noe du har laget.</p>
-          <a class="card-link" href="#">Les mer &rarr;</a>
-        </article>
-        <article class="card">
-          <h3>Prosjekt 2</h3>
-          <p>Legg til lenker til GitHub, rapporter (PDF i <code>site/assets/</code>) eller demoer.</p>
-          <a class="card-link" href="#">Les mer &rarr;</a>
-        </article>
-        <article class="card">
-          <h3>Prosjekt 3</h3>
-          <p>Du kan enkelt kopiere en <code>&lt;article class="card"&gt;</code>-blokk for å legge til flere.</p>
-          <a class="card-link" href="#">Les mer &rarr;</a>
-        </article>
+        <div class="journey-grid">
+          <div class="timeline">
+            <!-- Institutttillitsvalgt -->
+            <article class="timeline-item is-current">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="aug 2026 – nå" data-en="Aug 2026 – Present">aug 2026 – nå</span>
+                <span class="timeline-badge" data-no="Pågående" data-en="Current">Pågående</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Institutttillitsvalgt" data-en="Department Student Representative">Institutttillitsvalgt</h3>
+                <span class="timeline-org" data-no="· NTNU, IV-fakultetet (MTP-instituttet)" data-en="· NTNU, Faculty of Engineering (MTP)">· NTNU, IV-fakultetet (MTP-instituttet)</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Valgt inn i studentrådet ved IV-fakultetet som talerør for studentene på Ingeniørvitenskap & IKT. Jobber tett med både institutt- og fakultetsledelsen for å løfte den faglige kvaliteten og skape et enda bedre sosialt studiemiljø."
+                 data-en="Elected to the Faculty of Engineering student council representing Engineering & ICT students. Bridges students, department, and faculty leadership to strengthen both academic quality and the social study environment.">
+                Valgt inn i studentrådet ved IV-fakultetet som talerør for studentene på Ingeniørvitenskap &amp; IKT. Jobber tett med både institutt- og fakultetsledelsen for å løfte den faglige kvaliteten og skape et enda bedre sosialt studiemiljø.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Studentdemokrati" data-en="Student Governance">Studentdemokrati</li>
+                <li data-no="Kvalitetsarbeid" data-en="Quality Improvement">Kvalitetsarbeid</li>
+                <li data-no="Samarbeid" data-en="Stakeholder Dialogue">Samarbeid</li>
+              </ul>
+              <div class="timeline-media">
+                <figure class="media-frame">
+                  <img src="assets/ITV.jpg" alt="Studentrådet ved IV-fakultetet på NTNU" loading="lazy" data-lightbox>
+                  <figcaption data-no="Studentrådet ved IV-fakultetet samlet i Trondheim." data-en="The Faculty of Engineering student council gathered in Trondheim.">Studentrådet ved IV-fakultetet samlet i Trondheim.</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Trondheim kommune -->
+            <article class="timeline-item is-current">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="aug 2024 – nå" data-en="Aug 2024 – Present">aug 2024 – nå</span>
+                <span class="timeline-badge" data-no="Pågående" data-en="Current">Pågående</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Kulturmedarbeider" data-en="Cultural & Youth Program Coordinator">Kulturmedarbeider</h3>
+                <span class="timeline-org">· Trondheim kommune</span>
+              </div>
+              <p class="timeline-progression"
+                 data-no="Også Støttekontakt (aug 2024 – sep 2025)"
+                 data-en="Also Personal Support Companion (Aug 2024 – Sep 2025)">
+                Også Støttekontakt (aug 2024 – sep 2025)
+              </p>
+              <p class="timeline-body"
+                 data-no="Har hovedansvar for å planlegge og lede en ukentlig fritidsklubb for barn og ungdom med spesielle behov. Kjernen i jobben er å skape trygge og inkluderende rammer der både deltakerne og støttekontaktene deres opplever mestring og tilhørighet."
+                 data-en="Lead responsibility for planning and running a weekly youth club for children and young people with special needs. At its core, the role is about building a safe, inclusive space where both participants and their support companions experience mastery and belonging.">
+                Har hovedansvar for å planlegge og lede en ukentlig fritidsklubb for barn og ungdom med spesielle behov. Kjernen i jobben er å skape trygge og inkluderende rammer der både deltakerne og støttekontaktene deres opplever mestring og tilhørighet.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Inkludering" data-en="Inclusion">Inkludering</li>
+                <li data-no="Planlegging" data-en="Planning">Planlegging</li>
+                <li data-no="Tilrettelegging" data-en="Facilitation">Tilrettelegging</li>
+                <li data-no="Ansvar" data-en="Ownership">Ansvar</li>
+              </ul>
+            </article>
+
+            <!-- Learn2 Gruppen -->
+            <article class="timeline-item is-current">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="des 2023 – nå" data-en="Dec 2023 – Present">des 2023 – nå</span>
+                <span class="timeline-badge" data-no="Pågående" data-en="Current">Pågående</span>
+                <span>Learn2Ski</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Langrennsinstruktør" data-en="Cross-Country Ski Instructor">Langrennsinstruktør</h3>
+                <span class="timeline-org">· Learn2 Gruppen AS</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Holder kurs og privattimer for voksne på alle nivåer, fra helt ferske nybegynnere til erfarne turløpere. Rollen handler om å oversette teknikk til enkel, konkret veiledning som gir rask mestring i sporet."
+                 data-en="Teaches group courses and private sessions for adults across all skill levels, from first-timers to seasoned skiers. The role is all about turning technique into clear, actionable coaching that builds confidence on snow.">
+                Holder kurs og privattimer for voksne på alle nivåer, fra helt ferske nybegynnere til erfarne turløpere. Rollen handler om å oversette teknikk til enkel, konkret veiledning som gir rask mestring i sporet.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Formidling" data-en="Communication">Formidling</li>
+                <li data-no="Veiledning" data-en="Coaching">Veiledning</li>
+                <li data-no="Langrenn" data-en="Cross-Country Skiing">Langrenn</li>
+              </ul>
+            </article>
+
+            <!-- Cermaq Norway -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="sommer 2025 & 2026" data-en="Summer 2025 & 2026">sommer 2025 &amp; 2026</span>
+                <span data-no="Loppa, Troms og Finnmark" data-en="Loppa, Northern Norway">Loppa, Troms og Finnmark</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Fiskerøkter (sommervikar)" data-en="Aquaculture Technician (Summer)">Fiskerøkter (sommervikar)</h3>
+                <span class="timeline-org">· Cermaq Norway AS, avd. Marøya</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="To somre i Finnmark med praktisk, daglig drift av to oppdrettsanlegg og til sammen 14 mærer. Tett samspill i et lite driftsteam på 5–6 personer i skiftende kystvær ga solid erfaring med ansvar, presisjon og operativ drift."
+                 data-en="Two summers in northern Norway working hands-on with the daily operations of two aquaculture sites totaling 14 sea cages. Close teamwork in a 5–6 person crew under shifting coastal conditions built practical reliability and operational discipline.">
+                To somre i Finnmark med praktisk, daglig drift av to oppdrettsanlegg og til sammen 14 mærer. Tett samspill i et lite driftsteam på 5–6 personer i skiftende kystvær ga solid erfaring med ansvar, presisjon og operativ drift.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Havbruksdrift" data-en="Aquaculture Operations">Havbruksdrift</li>
+                <li data-no="Teamarbeid" data-en="Teamwork">Teamarbeid</li>
+                <li data-no="Praktisk drift" data-en="Field Operations">Praktisk drift</li>
+              </ul>
+              <div class="timeline-media">
+                <figure class="media-frame">
+                  <img src="assets/cermaq_anlegg.jpeg" alt="Oppdrettsanlegg ved Cermaq Norway i Finnmark" loading="lazy" data-lightbox>
+                  <figcaption data-no="Arbeidsplassen i Loppa: oppdrettsanlegg i nordnorske omgivelser." data-en="Workplace in Loppa: aquaculture sites in northern Norway.">Arbeidsplassen i Loppa: oppdrettsanlegg i nordnorske omgivelser.</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- OverOslo -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="2024 – jul 2026" data-en="2024 – Jul 2026">2024 – jul 2026</span>
+                <span>Oslo</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Mellomleder og leder for Opland Crew" data-en="Middle Manager & Opland Crew Lead">Mellomleder og leder for Opland Crew</h3>
+                <span class="timeline-org">· OverOslo (Scene Grefsenkollen AS)</span>
+              </div>
+              <p class="timeline-progression"
+                 data-no="Vokste fra Festivalarbeider (sommer '24 & '25) til Crew-leder (feb – jul 2026)"
+                 data-en="Progressed from Festival Crew (Summer '24 & '25) to Crew Lead (Feb – Jul 2026)">
+                Vokste fra Festivalarbeider (sommer '24 &amp; '25) til Crew-leder (feb – jul 2026)
+              </p>
+              <p class="timeline-body"
+                 data-no="Startet på rigg og scenearbeid under en av Norges største musikkfestivaler, før jeg tok over ledelsen av Opland Crew med ansvar for rekruttering og oppfølging av 28 personer. Som bindeledd mellom crewet og festivalledelsen fikk jeg bryne meg på ledelse i hektiske og uforutsigbare situasjoner."
+                 data-en="Started on rigging and stage operations at one of Norway's largest music festivals before stepping up to lead Opland Crew, recruiting and supporting 28 people. Acting as the link between crew and festival management sharpened calm decision-making under fast-changing, high-pressure conditions.">
+                Startet på rigg og scenearbeid under en av Norges største musikkfestivaler, før jeg tok over ledelsen av Opland Crew med ansvar for rekruttering og oppfølging av 28 personer. Som bindeledd mellom crewet og festivalledelsen fikk jeg bryne meg på ledelse i hektiske og uforutsigbare situasjoner.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Ledelse" data-en="Leadership">Ledelse</li>
+                <li data-no="Rekruttering" data-en="Recruitment">Rekruttering</li>
+                <li data-no="Koordinering" data-en="Coordination">Koordinering</li>
+                <li data-no="Stressmestring" data-en="Composure Under Pressure">Stressmestring</li>
+              </ul>
+              <div class="timeline-media">
+                <figure class="media-frame">
+                  <img src="assets/overoslo.JPG" alt="På jobb med Opland Crew under OverOslo på Grefsenkollen" loading="lazy" data-lightbox>
+                  <figcaption data-no="På farten under opprigg og drift med Opland Crew på OverOslo." data-en="On the move during setup and operations with Opland Crew at OverOslo.">På farten under opprigg og drift med Opland Crew på OverOslo.</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Studentmentor -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="apr 2025 – des 2025" data-en="Apr 2025 – Dec 2025">apr 2025 – des 2025</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Studentmentor" data-en="Student Mentor">Studentmentor</h3>
+                <span class="timeline-org" data-no="· NTNU, IV-fakultetet" data-en="· NTNU, Faculty of Engineering">· NTNU, IV-fakultetet</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Lønnet mentorstilling for ferske ingeniørstudenter ved IV-fakultetet. Gjennom både sosiale treff og faglig oppfølging handlet rollen om å senke terskelen inn i studielivet, skape tilhørighet og motvirke frafall i første semester."
+                 data-en="Paid mentorship position guiding incoming engineering students at the Faculty of Engineering. Through both social gatherings and academic check-ins, the focus was on fostering belonging and helping first-year students thrive through their first semester.">
+                Lønnet mentorstilling for ferske ingeniørstudenter ved IV-fakultetet. Gjennom både sosiale treff og faglig oppfølging handlet rollen om å senke terskelen inn i studielivet, skape tilhørighet og motvirke frafall i første semester.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Mentorskap" data-en="Mentorship">Mentorskap</li>
+                <li data-no="Studiemiljø" data-en="Student Community">Studiemiljø</li>
+                <li data-no="Faglig støtte" data-en="Academic Support">Faglig støtte</li>
+              </ul>
+            </article>
+
+            <!-- Oslo kommune -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="sep 2022 – jan 2024" data-en="Sep 2022 – Jan 2024">sep 2022 – jan 2024</span>
+                <span>Oslo</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Lærervikar & Assistent" data-en="Substitute Teacher & Student Assistant">Lærervikar &amp; Assistent</h3>
+                <span class="timeline-org">· Oslo kommune (Engebråten ungdomsskole)</span>
+              </div>
+              <p class="timeline-progression"
+                 data-no="67 % stilling som assistent (2022 – 2023) og tilkallingsvikar som lærer (2022 – 2024)"
+                 data-en="67% Student Assistant (2022 – 2023) & On-Call Substitute Teacher (2022 – 2024)">
+                67 % stilling som assistent (2022 – 2023) og tilkallingsvikar som lærer (2022 – 2024)
+              </p>
+              <p class="timeline-body"
+                 data-no="Fulgte opp ungdom med behov for ekstra støtte i skolehverdagen, kombinert med undervisning som tilkallingsvikar. En viktig erfaring i tålmodighet, tydelig kommunikasjon og å møte mennesker der de er."
+                 data-en="Supported lower-secondary students needing extra follow-up alongside on-call substitute teaching. A formative experience in patience, clear structure, and meeting people where they are.">
+                Fulgte opp ungdom med behov for ekstra støtte i skolehverdagen, kombinert med undervisning som tilkallingsvikar. En viktig erfaring i tålmodighet, tydelig kommunikasjon og å møte mennesker der de er.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Oppfølging" data-en="Mentoring">Oppfølging</li>
+                <li data-no="Undervisning" data-en="Teaching">Undervisning</li>
+                <li data-no="Relasjonsbygging" data-en="Relationship Building">Relasjonsbygging</li>
+              </ul>
+            </article>
+
+            <!-- Kjelsås IL -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="sep 2020 – jun 2022" data-en="Sep 2020 – Jun 2022">sep 2020 – jun 2022</span>
+                <span>Oslo</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Aktivitetsleder" data-en="Activity Leader">Aktivitetsleder</h3>
+                <span class="timeline-org">· Kjelsås IL</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Hadde ansvar for å planlegge og gjennomføre et ukentlig aktivitetstilbud i regi av Kjelsås idrettslag. Et tidlig og viktig møte med det å ta ansvar for en gruppe og skape engasjement rundt felles aktivitet."
+                 data-en="Planned and led a weekly activity program for Kjelsås sports club. An early foundation in taking initiative, organizing groups, and building energy around shared physical activity.">
+                Hadde ansvar for å planlegge og gjennomføre et ukentlig aktivitetstilbud i regi av Kjelsås idrettslag. Et tidlig og viktig møte med det å ta ansvar for en gruppe og skape engasjement rundt felles aktivitet.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Idrett" data-en="Sports">Idrett</li>
+                <li data-no="Organisering" data-en="Organizing">Organisering</li>
+                <li data-no="Ledelse" data-en="Leadership">Ledelse</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Sidekolonne: Interesser & videoer som kommer naturlig mens man scroller -->
+          <aside class="aside-rail aside-rail--spaced" aria-label="Interesser og glimt utenfor CV-en">
+            <!-- Langrenn -->
+            <article class="aside-card reveal">
+              <div class="aside-media">
+                <video muted loop playsinline preload="metadata" data-autoplay-scroll aria-label="Video fra langrennstur">
+                  <source src="assets/langrenn.MOV" type="video/quicktime">
+                  <source src="assets/langrenn.MOV" type="video/mp4">
+                </video>
+                <button type="button" class="sound-btn" data-no="🔇 Lyd av" data-en="🔇 Muted">🔇 Lyd av</button>
+              </div>
+              <div class="aside-body">
+                <span class="aside-kicker" data-no="Langrenn" data-en="Cross-Country Skiing">Langrenn</span>
+                <h3 data-no="Tidligere satsing, fortsatt i sporet" data-en="Former racer, still on skinny skis">Tidligere satsing, fortsatt i sporet</h3>
+                <p data-no="Jeg satset aktivt som langrennsløper frem til jeg var 20 år, før jeg la konkurranseskia på hylla. Det er grunnen til at dette klippet er med: treningen formet utholdenheten min, og gleden av nypreppa spor lever videre som instruktør i Learn2Ski."
+                   data-en="I competed seriously in cross-country skiing until I turned 20, before hanging up my racing skis. That's why this clip is here: years of training built my grit, and the love for groomed tracks lives on as an instructor with Learn2Ski.">
+                  Jeg satset aktivt som langrennsløper frem til jeg var 20 år, før jeg la konkurranseskia på hylla. Det er grunnen til at dette klippet er med: treningen formet utholdenheten min, og gleden av nypreppa spor lever videre som instruktør i Learn2Ski.
+                </p>
+                <figure class="aside-subphoto">
+                  <img src="assets/interesse_langrenn.JPG" alt="Nypreppa langrennsløyper i vintersol" loading="lazy" data-lightbox>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Randonee -->
+            <article class="aside-card reveal">
+              <div class="aside-media">
+                <video muted loop playsinline preload="metadata" data-autoplay-scroll aria-label="Video fra randoneetur">
+                  <source src="assets/randonee_clip.mp4" type="video/mp4">
+                </video>
+                <button type="button" class="sound-btn" data-no="🔇 Lyd av" data-en="🔇 Muted">🔇 Lyd av</button>
+              </div>
+              <div class="aside-body">
+                <span class="aside-kicker" data-no="Randonee" data-en="Ski Touring">Randonee</span>
+                <h3 data-no="Her lader jeg batteriene" data-en="Where I recharge">Her lader jeg batteriene</h3>
+                <figure class="aside-subphoto">
+                  <img src="assets/interesse_randonee.JPG" alt="Klyving med ski på sekken opp en bratt vinterrygg" loading="lazy" data-lightbox>
+                </figure>
+              </div>
+            </article>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <section id="kontakt" class="section container">
-      <h2>Kontakt</h2>
-      <p>Ta gjerne kontakt via e-post eller finn meg på andre plattformer:</p>
-      <ul class="contact-list">
-        <li><strong>E-post:</strong> <a href="mailto:brukernavn@stud.ntnu.no">brukernavn@stud.ntnu.no</a></li>
-        <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/dittbrukernavn</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com/in/dittnavn</a></li>
-      </ul>
+    <!-- ================================================================
+         Frivillige verv + sidekolonne med Fjelløping & På tur
+         ================================================================ -->
+    <section id="frivillig" class="section section--verv">
+      <div class="container container--wide">
+        <div class="section-header">
+          <span class="section-kicker" data-no="Ren frivillighet" data-en="Pure Volunteering">Ren frivillighet</span>
+          <h2 data-no="Frivillige verv" data-en="Voluntary Roles">Frivillige verv</h2>
+          <p class="section-intro"
+             data-no="Verv jeg tar på meg utelukkende fordi det gir energi, samhold og gjør studietiden i Trondheim bedre for flere."
+             data-en="Roles I take on purely for the community, energy, and joy of making student life in Trondheim better for everyone.">
+            Verv jeg tar på meg utelukkende fordi det gir energi, samhold og gjør studietiden i Trondheim bedre for flere.
+          </p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="timeline">
+            <!-- IV-dagene -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period">NTNU</span>
+                <span class="timeline-badge" data-no="Frivillig" data-en="Volunteer">Frivillig</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3>IV-dagene</h3>
+                <span class="timeline-org" data-no="· Karrieredagene ved IV-fakultetet" data-en="· Career Fair, Faculty of Engineering">· Karrieredagene ved IV-fakultetet</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Frivillig i organisasjonen bak IV-dagene, karrieredagene som kobler studenter på ingeniørstudiene ved NTNU med næringslivet gjennom stands, foredrag og arrangementer."
+                 data-en="Volunteer in the team behind IV-dagene, the career fair connecting engineering students at NTNU with industry partners through stands, talks, and events.">
+                Frivillig i organisasjonen bak IV-dagene, karrieredagene som kobler studenter på ingeniørstudiene ved NTNU med næringslivet gjennom stands, foredrag og arrangementer.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Karrieredager" data-en="Career Fair">Karrieredager</li>
+                <li data-no="Næringslivskontakt" data-en="Industry Relations">Næringslivskontakt</li>
+                <li data-no="Arrangement" data-en="Events">Arrangement</li>
+              </ul>
+              <div class="timeline-media">
+                <figure class="media-frame">
+                  <img src="assets/IV-dagene.jpeg" alt="Gjengen bak IV-dagene foran Hovedbygningen på NTNU" loading="lazy" data-lightbox>
+                  <figcaption data-no="IV-dagene samlet foran Hovedbygningen på Gløshaugen." data-en="The IV-dagene team in front of the Main Building at NTNU.">IV-dagene samlet foran Hovedbygningen på Gløshaugen.</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Arrkom (inkl. Stiftelsesfesten) -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period">Hybrida</span>
+                <span class="timeline-badge" data-no="Frivillig" data-en="Volunteer">Frivillig</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Arrkom (Arrangementskomiteen)" data-en="Arrkom (Events Committee)">Arrkom (Arrangementskomiteen)</h3>
+                <span class="timeline-org" data-no="· Hybrida, linjeforeningen for I&IKT" data-en="· Hybrida, Engineering & ICT Student Society">· Hybrida, linjeforeningen for I&amp;IKT</span>
+              </div>
+              <p class="timeline-progression"
+                 data-no="Hovedansvarlig for Stiftelsesfesten (200+ gjester · budsjett på flere hundre tusen kr)"
+                 data-en="Lead Organizer, Annual Anniversary Gala (200+ guests · multi-hundred-thousand NOK budget)">
+                Hovedansvarlig for Stiftelsesfesten (200+ gjester · budsjett på flere hundre tusen kr)
+              </p>
+              <p class="timeline-body"
+                 data-no="Med i arrangementskomiteen som planlegger og gjennomfører sosiale høydepunkter for studentene på Ingeniørvitenskap & IKT. Det største arrangementet vi står bak er Stiftelsesfesten, linjeforeningens største galla med over 200 deltakere og et budsjett på flere hundre tusen kroner, der jeg én gang har hatt hovedansvaret for hele gjennomføringen."
+                 data-en="Part of the events committee planning and running social highlights for Engineering & ICT students. Our flagship event is Stiftelsesfesten, the society's largest annual gala with 200+ guests and a budget of several hundred thousand NOK, where I served as head organizer responsible for the full execution.">
+                Med i arrangementskomiteen som planlegger og gjennomfører sosiale høydepunkter for studentene på Ingeniørvitenskap &amp; IKT. Det største arrangementet vi står bak er Stiftelsesfesten, linjeforeningens største galla med over 200 deltakere og et budsjett på flere hundre tusen kroner, der jeg én gang har hatt hovedansvaret for hele gjennomføringen.
+              </p>
+              <ul class="tag-list">
+                <li>Hybrida</li>
+                <li data-no="Prosjektledelse" data-en="Project Leadership">Prosjektledelse</li>
+                <li data-no="Budsjettansvar" data-en="Budget Responsibility">Budsjettansvar</li>
+                <li data-no="Stiftelsesfesten" data-en="Annual Gala">Stiftelsesfesten</li>
+              </ul>
+              <div class="timeline-media timeline-media--row">
+                <figure class="media-frame">
+                  <img src="assets/arrkom.JPG" alt="Arrkom i Hybrida-kilt" loading="lazy" data-lightbox>
+                  <figcaption data-no="Arrkom-gjengen i full Hybrida-kilt." data-en="The Arrkom crew in Hybrida kilts.">Arrkom-gjengen i full Hybrida-kilt.</figcaption>
+                </figure>
+                <figure class="media-frame">
+                  <img src="assets/stiftelsen2.JPG" alt="Scene og full sal under Hybridas stiftelsesfest" loading="lazy" data-lightbox>
+                  <figcaption data-no="Fullt trykk på scenen under Stiftelsesfesten." data-en="Full energy on stage at the Anniversary Gala.">Fullt trykk på scenen under Stiftelsesfesten.</figcaption>
+                </figure>
+                <figure class="media-frame">
+                  <img src="assets/stiftelsen.JPG" alt="Stemning i salen på stiftelsesfesten" loading="lazy" data-lightbox>
+                  <figcaption data-no="Galla og festmiddag med 200+ deltakere." data-en="Gala dinner with 200+ guests.">Galla og festmiddag med 200+ deltakere.</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Nestleder fadderuken -->
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-period" data-no="aug 2025" data-en="Aug 2025">aug 2025</span>
+                <span class="timeline-badge" data-no="Frivillig" data-en="Volunteer">Frivillig</span>
+                <span>Trondheim</span>
+              </div>
+              <div class="timeline-head">
+                <h3 data-no="Nestleder i Fadderuken" data-en="Deputy Lead, Buddy Week (Fadderuken)">Nestleder i Fadderuken</h3>
+                <span class="timeline-org">· Hybrida</span>
+              </div>
+              <p class="timeline-body"
+                 data-no="Var med på å planlegge og lede fadderuken for det nye kullet på Ingeniørvitenskap & IKT. Hovedfokuset var å gi ferske studenter en trygg, sosial og inkluderende start på studietiden i Trondheim."
+                 data-en="Co-led the planning and execution of Buddy Week for incoming Engineering & ICT students, focused on giving new students a warm, inclusive, and memorable start to life in Trondheim.">
+                Var med på å planlegge og lede fadderuken for det nye kullet på Ingeniørvitenskap &amp; IKT. Hovedfokuset var å gi ferske studenter en trygg, sosial og inkluderende start på studietiden i Trondheim.
+              </p>
+              <ul class="tag-list">
+                <li data-no="Fadderuke" data-en="Onboarding">Fadderuke</li>
+                <li data-no="Ledelse" data-en="Leadership">Ledelse</li>
+                <li data-no="Inkludering" data-en="Inclusion">Inkludering</li>
+              </ul>
+              <div class="timeline-media">
+                <figure class="media-frame">
+                  <img src="assets/nestleder_fadder.JPEG" alt="Faddergruppe og faddere under fadderuken i Hybrida" loading="lazy" data-lightbox>
+                  <figcaption data-no="God stemning og lagånd under fadderuken." data-en="High spirits and team spirit during Buddy Week.">God stemning og lagånd under fadderuken.</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+
+          <!-- Sidekolonne: Fjelløping & På tur -->
+          <aside class="aside-rail aside-rail--spaced" aria-label="Flere interesser og glimt">
+            <!-- Fjelløping -->
+            <article class="aside-card reveal">
+              <div class="aside-media-pair">
+                <img src="assets/fjellløping2.JPG" alt="Fjelløping langs bratt rygg med fjordutsikt" loading="lazy" data-lightbox>
+                <img src="assets/fjellloping.jpg" alt="Sommerløping over snøfonn i høyfjellet" loading="lazy" data-lightbox>
+              </div>
+              <div class="aside-body">
+                <span class="aside-kicker" data-no="Fjelløping" data-en="Mountain Running">Fjelløping</span>
+                <h3 data-no="Sommerversjonen av topptur" data-en="The summer version of ski touring">Sommerversjonen av topptur</h3>
+              </div>
+            </article>
+
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Utdanning (kompakt seksjon)
+         ================================================================ -->
+    <section id="utdanning" class="section">
+      <div class="container container--wide">
+        <div class="section-header">
+          <span class="section-kicker" data-no="Akademisk bakgrunn" data-en="Academic Background">Akademisk bakgrunn</span>
+          <h2 data-no="Utdanning" data-en="Education">Utdanning</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <span class="edu-period" data-no="aug 2024 – mai 2029" data-en="Aug 2024 – May 2029">aug 2024 – mai 2029</span>
+            <h3 data-no="Master i Ingeniørvitenskap og IKT (M.Sc.)" data-en="M.Sc. in Engineering and ICT">Master i Ingeniørvitenskap og IKT (M.Sc.)</h3>
+            <p class="edu-school" data-no="Norges teknisk-naturvitenskapelige universitet (NTNU)" data-en="Norwegian University of Science and Technology (NTNU)">Norges teknisk-naturvitenskapelige universitet (NTNU)</p>
+            <p class="edu-note"
+               data-no="Femårig integrert sivilingeniørstudium som kombinerer klassiske ingeniørfag med informasjonsteknologi og digital problemløsning."
+               data-en="Five-year integrated master's program combining core engineering disciplines with information technology and digital problem-solving.">
+              Femårig integrert sivilingeniørstudium som kombinerer klassiske ingeniørfag med informasjonsteknologi og digital problemløsning.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-period" data-no="aug 2019 – jun 2022" data-en="Aug 2019 – Jun 2022">aug 2019 – jun 2022</span>
+            <h3 data-no="Videregående opplæring" data-en="Upper Secondary Education">Videregående opplæring</h3>
+            <p class="edu-school">Nydalen videregående skole</p>
+            <p class="edu-note" data-no="Oslo, Norge" data-en="Oslo, Norway">Oslo, Norge</p>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year"></span> Ditt Navn &middot; Publisert på <code>folk.ntnu.no</code></p>
+    <div class="container container--wide footer-inner">
+      <p>&copy; <span id="year"></span> Johannes Edelssønn Galåen</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/johannesgalaaen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/johannesgalaen" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:johannesgalaen@gmail.com" data-no="E-post" data-en="Email">E-post</a>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=10"></script>
 </body>
 </html>
