@@ -119,7 +119,7 @@ if (filterButtons.length > 0 && projectCards.length > 0) {
       });
 
       updateFilterCount(root.getAttribute("lang") || "no");
-      window.dispatchEvent(new Event("scroll"));
+      requestRevealUpdate();
     });
   });
 }
@@ -195,6 +195,8 @@ const AUTO_REVEAL_SELECTOR = [
 const revealItems = Array.from(new Set(document.querySelectorAll(AUTO_REVEAL_SELECTOR)));
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+let requestRevealUpdate = () => {};
+
 if (revealItems.length > 0 && !prefersReducedMotion) {
   revealItems.forEach((el) => {
     el.style.willChange = "opacity, transform";
@@ -220,12 +222,12 @@ if (revealItems.length > 0 && !prefersReducedMotion) {
     }
   }
 
-  function requestRevealUpdate() {
+  requestRevealUpdate = function () {
     if (!ticking) {
       ticking = true;
       requestAnimationFrame(updateScrollReveal);
     }
-  }
+  };
 
   updateScrollReveal();
   window.addEventListener("scroll", requestRevealUpdate, { passive: true });
@@ -331,6 +333,12 @@ if (compareBtn && compareDrawer) {
       const lang = root.getAttribute("lang") || "no";
       labelEl.textContent = labelEl.getAttribute(`data-${lang}`);
     }
+
+    requestRevealUpdate();
+  });
+
+  compareDrawer.addEventListener("transitionend", () => {
+    requestRevealUpdate();
   });
 }
 
@@ -349,14 +357,16 @@ if (mixSegments.length > 0) {
     const text = seg.getAttribute(`data-tip-${lang}`) || seg.getAttribute("data-tip-no");
     if (!text) return;
     tooltip.textContent = text;
+    tooltip.style.left = "50%";
+    tooltip.classList.add("is-visible");
+    const halfW = Math.ceil(tooltip.offsetWidth / 2) + 12;
     const rect = seg.getBoundingClientRect();
-    const centerX = Math.min(
-      Math.max(rect.left + rect.width / 2, 120),
-      window.innerWidth - 120
-    );
+    const centerX =
+      halfW * 2 >= window.innerWidth
+        ? window.innerWidth / 2
+        : Math.max(halfW, Math.min(window.innerWidth - halfW, rect.left + rect.width / 2));
     tooltip.style.left = `${centerX}px`;
     tooltip.style.top = `${rect.top}px`;
-    tooltip.classList.add("is-visible");
   }
 
   function hideTip() {
